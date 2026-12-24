@@ -1,0 +1,17 @@
+[
+  {
+    "id": "supported",
+    "reference": "Exchanges require a receipt. Gift cards never expire.",
+    "answer": "Exchanges require a receipt. Gift cards never expire."
+  },
+  {
+    "id": "unsupported",
+    "reference": "Orders ship on Mondays.",
+    "answer": "Weekend delivery is free. Members receive cashback."
+  },
+  {
+    "id": "mixed",
+    "reference": "Returns are allowed within 30 days.",
+    "answer": "Returns are allowed within 30 days and pickup is free."
+  }
+]
